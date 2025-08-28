@@ -1,0 +1,10 @@
+{
+  "name": "gancteck-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/gancteck-e2e/src",
+  "tags": [],
+  "implicitDependencies": ["gancteck"],
+  "// targets": "to see all targets run: nx show project gancteck-e2e --web",
+  "targets": {}
+}
