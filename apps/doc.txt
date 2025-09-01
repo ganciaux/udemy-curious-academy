@@ -1,0 +1,4 @@
+npx create-nx-workspace@latest --cloud=false
+npx nx serve gancteck
+npx nx g c src/features/video-games/components/list-video-games
+SCAM : Single Component As Module

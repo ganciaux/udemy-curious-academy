@@ -2,7 +2,9 @@
   "name": "@curious-academy/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "start": "npx nx serve gancteck"
+  },
   "private": true,
   "dependencies": {
     "@angular/common": "~20.1.0",

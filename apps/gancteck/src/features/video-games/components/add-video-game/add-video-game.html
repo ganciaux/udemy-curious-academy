@@ -1,0 +1,6 @@
+<p>add-video-game works!</p>
+<form #myForm="ngForm">
+    <input type="text" required name="label" [(ngModel)]="videoGame.label" placeholder="Label" />
+    <input type="number" required name="year" [(ngModel)]="videoGame.year" placeholder="Year" />
+    <button type="submit" (click)="addGame()" [disabled]="myForm.invalid">Add</button>
+</form>

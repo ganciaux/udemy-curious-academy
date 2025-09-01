@@ -1,0 +1,10 @@
+@if (people$ | async; as people) {
+    <select>
+      @for(person of people; track person.id) {
+        <option value="{{person.id}}">{{person.name}}</option>
+      }
+    </select>
+  } @else {
+    <p>Chargement...</p>
+  }
+ 

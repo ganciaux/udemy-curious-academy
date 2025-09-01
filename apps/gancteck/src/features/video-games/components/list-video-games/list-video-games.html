@@ -1,0 +1,4 @@
+<p>list: {{list | json}}</p>
+<app-filters-video-games></app-filters-video-games>
+<app-table-video-games [list]="list" title="Video Games" (deleteGame)="deleteGame($event)"></app-table-video-games>
+

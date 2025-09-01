@@ -1,0 +1,5 @@
+<h1>{{title()}}</h1>
+@for(item of list(); track item.id) {
+  <p>{{item.label}} - {{item.year}} <button (click)="deleteGameCurrent(item.id)">Delete</button></p>
+}
+@empty() {<p>is empty</p>}
